@@ -56,7 +56,7 @@ def main():
     if not no:
         sys.exit(f'账号里没找到 {host}，没有做任何改动')
     r = call('PATCH', f'/agent/pages/{no}', {'html': page})
-    print(f"已更新 {r.get('url') or host}，{jobs} 个岗位，扣积分 {r.get('creditsCharged')}，剩余 {r.get('creditsRemaining')}")
+    print(f"已更新 {r.get('url') or host}，{jobs} 个岗位，扣积分 {r.get('creditsCharged')}")
 
 
 if __name__ == '__main__':
