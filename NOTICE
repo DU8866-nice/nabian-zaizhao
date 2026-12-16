@@ -1,0 +1,5 @@
+网页里内嵌的英文和数字字体是 Geist（https://github.com/vercel/geist-font），按 SIL Open Font License 1.1 使用，许可见 licenses/Geist-OFL.txt。
+
+加拿大岗位的职业名、雇主、地点和薪资来自加拿大政府 Job Bank（https://www.jobbank.gc.ca）。加拿大政府网站的内容可以非商业转载，需要注明出处；商业转载要另外取得许可。
+欧洲部分岗位来自 Arbeitnow（https://www.arbeitnow.com）的公开接口，使用条件是链接回它的网站。
+岗位内容的权利归原发布者，不在本仓库的 MIT 许可范围内。

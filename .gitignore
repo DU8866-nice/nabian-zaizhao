@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# 抓到的岗位和生成的网页不进仓库
+data/jobs.json
+public/

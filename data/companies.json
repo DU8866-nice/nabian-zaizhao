@@ -1,0 +1,18 @@
+[
+["greenhouse","imc","IMC（做市交易）"],["greenhouse","flowtraders","Flow Traders（做市交易）"],["greenhouse","optiverus","Optiver（做市交易）"],
+["greenhouse","jumptrading","Jump Trading（量化交易）"],["greenhouse","janestreet","Jane Street（量化交易）"],["greenhouse","drweng","DRW（自营交易）"],
+["greenhouse","dvtrading","DV Trading（自营交易）"],["greenhouse","virtu","Virtu（做市交易）"],["greenhouse","towerresearchcapital","Tower Research（高频交易）"],
+["greenhouse","quberesearchandtechnologies","QRT（量化基金）"],["greenhouse","squarepointcapital","Squarepoint（量化基金）"],["greenhouse","worldquant","WorldQuant（量化基金）"],
+["greenhouse","schonfeld","Schonfeld（对冲基金）"],["greenhouse","point72","Point72（对冲基金）"],["greenhouse","traderepublicbank","Trade Republic（德国券商）","德国"],
+["greenhouse","charlesriverassociates","CRA（经济咨询）"],["greenhouse","stripe","Stripe（支付）"],["greenhouse","databricks","Databricks（数据平台）"],
+["greenhouse","canonical","Canonical（Ubuntu 母公司）"],["greenhouse","celonis","Celonis（企业软件）"],["greenhouse","agoda","Agoda（订房平台）"],
+["greenhouse","airbnb","Airbnb（民宿平台）"],["greenhouse","teampicnic","Picnic（荷兰线上超市）"],["greenhouse","hellofresh","HelloFresh（生鲜电商）"],
+["greenhouse","mirakl","Mirakl（电商软件）"],["greenhouse","waymo","Waymo（自动驾驶）"],["greenhouse","asm","ASM（荷兰半导体设备）"],
+["greenhouse","formlabs","Formlabs（3D 打印）"],["greenhouse","genscript","金斯瑞 GenScript（生物技术）"],["greenhouse","appier","Appier（AI 营销软件）"],
+["greenhouse","neteasegames","网易游戏（海外）"],
+["lever","palantir","Palantir（数据软件）"],["lever","alice-bob","Alice & Bob（法国量子计算）"],["lever","ion","ION（金融软件）"],
+["lever","veeva","Veeva（医药软件）"],["lever","spotify","Spotify（音乐平台）"],["lever","shopback-2","ShopBack（返利平台）"],
+["lever","lalamove","Lalamove（货拉拉海外）"],
+["ashby","the-exploration-company","The Exploration Company（欧洲航天）"],["ashby","sereact","Sereact（德国机器人）"],["ashby","keyrock","Keyrock（数字资产交易）"],
+["ashby","trading212","Trading 212（券商）"],["ashby","airwallex","空中云汇 Airwallex（支付）"]
+]

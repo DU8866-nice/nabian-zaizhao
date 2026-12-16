@@ -1,0 +1,104 @@
+# 加拿大 Job Bank 的职业名对照：英文关键词（正则，从上往下第一个匹配的算）	中文	方向
+truck driver helper	卡车司机助手	司机仓储
+supervisor, truck drivers	卡车司机主管	司机仓储
+long haul truck|long combination vehicle	长途卡车司机	司机仓储
+truck driver|tractor-trailer|dump truck	卡车司机	司机仓储
+bus driver	公交司机	司机仓储
+courier|delivery driver|taxi|chauffeur	送货司机	司机仓储
+dispatcher|transportation coordinator|logistics	物流调度	司机仓储
+shipper|warehouse|material handler|forklift|order picker	仓库工	司机仓储
+ship's captain|deckhand	船员	司机仓储
+executive chef|chef de cuisine|head chef	主厨	餐饮酒店
+sous-chef|sous chef	副主厨	餐饮酒店
+cook's helper|kitchen helper|dishwasher	厨房帮工	餐饮酒店
+cook, ethnic foods	特色菜厨师	餐饮酒店
+pizza cook	披萨厨师	餐饮酒店
+line cook	厨师	餐饮酒店
+chef	主厨	餐饮酒店
+cook	厨师	餐饮酒店
+baker(y)? supervisor	烘焙主管	餐饮酒店
+baker|pastry	面包糕点师	餐饮酒店
+restaurant assistant manager	餐厅副经理	餐饮酒店
+restaurant manager|food services? manager|manager, food	餐厅经理	餐饮酒店
+food service supervisor|restaurant supervisor|caf(e|é) supervisor|food assembly supervisor	餐饮领班	餐饮酒店
+food counter|food service counter|fast food|barista	快餐店员	餐饮酒店
+waiter|waitress|food and beverage server|bartender	服务员	餐饮酒店
+hotel general manager|motel manager|hotel manager	酒店经理	餐饮酒店
+hotel (front|clerk)|front desk	酒店前台	餐饮酒店
+housekeeping supervisor	客房主管	餐饮酒店
+housekeeping|room attendant|housekeeper	客房清洁	餐饮酒店
+early childhood|childcare educator	幼教老师	医护照看
+child ?care|nanny|babysitter|child caregiver	家庭保育员	医护照看
+home support|personal support|caregiver|companion|personal aide	上门护理	医护照看
+medical orderly|nurse aide|health care aide|patient care	护工	医护照看
+(registered|emergency|critical care|intensive care|practical|general duty).*nurse|\bnurse\b	护士	医护照看
+dental	牙科技师	医护照看
+physiotherap	物理治疗师	医护照看
+massage therapist|osteopath	推拿理疗师	医护照看
+physician|practitioner|specialist.*medicine|medicine specialist|internist|cardiologist|neurologist|psychiatrist|surgeon|doctor	医生	医护照看
+respiratory|sonographer|radiolog|laboratory technologist|pharmacy|optical laboratory	医技人员	医护照看
+social worker|community health	社工	医护照看
+construction (site )?(supervisor|manager)|construction superintendent	工地主管	技工建筑
+(carpenter|carpentry)	木工	技工建筑
+cabinetmaker	橱柜木匠	技工建筑
+automatic welding|welding machine operator	焊接机操作工	技工建筑
+weld	焊工	技工建筑
+plumber helper	水管工助手	技工建筑
+plumb|pipefitter|gas fitter	水管工	技工建筑
+electrician|electrical technician	电工	技工建筑
+electrical estimator|construction estimator	工程造价员	技工建筑
+drywall	石膏板安装工	技工建筑
+tile ?setter|marble	瓷砖石材工	技工建筑
+concrete	混凝土工	技工建筑
+brick ?layer|mason|stonemason	砌砖工	技工建筑
+roofer|shingler	屋顶工	技工建筑
+carpet layer|floor (covering|layer|installer)	地板地毯工	技工建筑
+paint	油漆工	技工建筑
+insulat|glazier|siding|window install	门窗保温工	技工建筑
+construction (helper|labourer|worker|craft)|general construction	建筑小工	技工建筑
+auto body|automotive body	汽车钣金工	技工建筑
+tire technician	轮胎技工	技工建筑
+mechanic helper	修车学徒	技工建筑
+bicycle mechanic	自行车维修工	技工建筑
+vehicle wrap	汽车贴膜工	技工建筑
+automotive (service|mechanic)|diesel|truck.*mechanic|\bmechanic\b	汽车维修工	技工建筑
+heavy[- ](duty )?equipment|crane|excavator|backhoe	工程机械操作工	技工建筑
+hvac|refrigeration|heating	空调制冷工	技工建筑
+millwright|maintenance (helper|worker)|building (maintenance|superintendent)|facility|handyman|appliance|cell phone repair|repair	维修工	技工建筑
+telecommunications technician|cable install	通信安装工	技工建筑
+landscap|arborist|grounds	园林工	工厂农场
+(farm|greenhouse|nursery|fruit|harvest|apiary|hogs|dairy|livestock|poultry|ranch|agricultur)	农场工	工厂农场
+meat cutter|butcher|slaughter	切肉工	工厂农场
+fish|seafood	水产加工	工厂农场
+(production|factory|processing).*(labourer|worker)|food processing|packag|labourer	工厂普工	工厂农场
+jewellery|jeweller	首饰加工	工厂农场
+(machine|saw|woodworking|cnc|machining).*operator|machinist|moulder|assembler	机器操作工	工厂农场
+sewing|tailor|upholster	缝纫工	工厂农场
+hair ?stylist|hairdresser|barber	理发师	店员服务
+beautician|esthetician|nail|tattoo|cosmetic	美容美甲	店员服务
+janitor|cleaner|cleaning|automobile aesthetics	保洁	店员服务
+cashier	收银员	店员服务
+store manager|shop manager|retail store supervisor|assistant manager - retail|retail manager|manager - retail	店长、店面主管	店员服务
+(retail|store|sales).*(clerk|associate|salesperson)|shelf	店员	店员服务
+service attendant|gas station	加油站员工	店员服务
+security guard	保安	店员服务
+customer service|call centre	客服	店员服务
+pet groom|dog|kennel|animal care	宠物美容照看	店员服务
+software|programmer|web developer|full stack	软件开发	计算机 AI
+information technology|IT\b|network|systems? (analyst|administrator)|data(base)? |cyber|director of technology	信息技术	计算机 AI
+graphic designer|illustrator|interior design|multimedia|video	设计师	商科职能
+marketing|social media|public relations	市场营销	商科职能
+bookkeeper|account(ant|ing)|payroll|tax	会计出纳	商科职能
+human resources|recruit	人事	商科职能
+procurement|buyer|purchasing	采购	商科职能
+property manager|real estate|leasing	物业经理	商科职能
+(business development|sales).*(officer|representative|specialist|manager|executive)|sales	销售	商科职能
+administrative|office|clerk|operations administrator|project administration|receptionist|secretary|scheduling	行政文员	商科职能
+translator|interpreter	翻译	商科职能
+financ|insurance|loan|mortgage	金融业务	金融量化
+drafter|detailer|survey|mechanical engineering|civil engineering|engineering technician|technologist	工程技术员	工程材料
+engineer|architect	工程师	工程材料
+chemist|laborator	化验员	数理化
+teacher|instructor|tutor|coach|fitness|recreation	教练、老师	店员服务
+general manager|manager	经理	商科职能
+supervisor|foreman	主管	商科职能

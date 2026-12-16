@@ -1,0 +1,59 @@
+name: 每天更新岗位
+on:
+  schedule:
+    - cron: "17 22 * * *"   # 北京时间每天早上 6:17，GitHub 有时会晚一些
+  workflow_dispatch:
+    inputs:
+      test_only:
+        description: "只试抓，不更新网站（网页在运行结果里下载）"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: daily
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: 取回上次的岗位
+        uses: actions/cache/restore@v6
+        with:
+          path: data/jobs.json
+          key: jobs-${{ github.run_id }}
+          restore-keys: jobs-
+      - name: 抓岗位并生成网页
+        run: python scripts/update.py
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+      - name: 存下这次的岗位
+        uses: actions/cache/save@v6
+        with:
+          path: data/jobs.json
+          key: jobs-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: 留一份网页供下载
+        if: inputs.test_only
+        uses: actions/upload-artifact@v7
+        with:
+          name: page
+          path: public/index.html
+          retention-days: 3
+      - name: 更新到 HtmlDock
+        if: ${{ !inputs.test_only }}
+        run: python scripts/publish.py
+        env:
+          HTMLDOCK_TOKEN: ${{ secrets.HTMLDOCK_TOKEN }}
+          PAGE_URL: ${{ vars.PAGE_URL || 'https://r5kmv5sk.htmltoweb.link' }}
+      - name: 记下今天的岗位数
+        if: ${{ !inputs.test_only }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history.csv
+          git diff --cached --quiet || (git commit -m "岗位数 $(TZ=Asia/Shanghai date +%F)" && git pull --rebase && git push)
